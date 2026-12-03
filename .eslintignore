@@ -1,3 +1,4 @@
 node_modules/
 
 main.js
+src/lib/shot-render.es.js
